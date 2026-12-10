@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e0f0d">
+<meta name="description" content="Amr Alaa El Deen Kamel — Electrical Inspector, Electrical QA/QC Engineer, Testing & Commissioning.">
+<title>Amr Alaa El Deen Kamel — Electrical Inspector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0f0d;
+  --surface:#161715;
+  --ink:#efeadf;
+  --muted:#9d988b;
+  --line:#2c2d2a;
+  --amber:#f2a81d;
+  --paper:#efeadf;
+  --display:'Barlow Condensed','IBM Plex Sans Arabic',sans-serif;
+  --body:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body[dir=rtl]{font-family:'IBM Plex Sans Arabic',sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(14,15,13,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.02em}
+.lamp{width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,168,29,.15),0 0 16px rgba(242,168,29,.6);flex:none}
+.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}
+.navlinks a{padding:4px 0;border-bottom:1px solid transparent}
+.navlinks a:hover,.navlinks a.active{color:var(--ink);border-color:var(--amber)}
+.navright{display:flex;gap:10px;align-items:center}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid #3a3b38;border-radius:8px;padding:8px 14px;cursor:pointer;font:600 13px var(--body)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+.menu{display:none;font-size:18px;padding:6px 12px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr minmax(260px,340px);gap:64px;align-items:end;padding:72px 0 64px}
+.status{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;margin-bottom:26px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(56px,8.5vw,112px);line-height:.92;letter-spacing:-.01em;margin:0 0 22px}
+body[dir=rtl] h1{font-size:clamp(50px,7.5vw,96px);line-height:1.15;letter-spacing:0}
+.role{font-size:clamp(17px,2vw,21px);color:var(--ink);margin:0 0 18px;font-weight:500}
+.intro{color:var(--muted);max-width:620px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:8px;font-size:15px;font-weight:600;border:1px solid #3a3b38;transition:border-color .2s,color .2s,background .2s}
+.btn.primary{background:var(--amber);color:#17130a;border-color:var(--amber)}
+.btn.primary:hover{background:#ffbb3a}
+.btn:not(.primary):hover{border-color:var(--amber);color:var(--amber)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+.portrait{position:relative;margin:0}
+.portrait img{width:100%;aspect-ratio:478/600;object-fit:cover;object-position:50% 20%;border-radius:4px;filter:grayscale(.15) contrast(1.02)}
+.portrait figcaption{position:absolute;inset-inline:0;bottom:0;padding:16px 18px;background:linear-gradient(transparent,rgba(14,15,13,.92) 45%);display:flex;justify-content:space-between;align-items:end;gap:12px;font-family:var(--display);font-weight:600;font-size:18px}
+.portrait figcaption span:last-child{color:var(--amber);font-size:14px;font-family:var(--body);font-weight:500}
+
+/* key figures */
+.figures{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.figure{padding:26px 24px 24px 0}
+.figure+.figure{padding-inline-start:24px;border-inline-start:1px solid var(--line)}
+.figure strong{display:block;font-family:var(--display);font-weight:700;font-size:48px;line-height:1;color:var(--ink)}
+.figure span{color:var(--muted);font-size:14px}
+
+/* bus divider: a single-line diagram element between sections */
+.bus{position:relative;height:1px;background:var(--line);margin:96px 0 72px}
+.bus::before,.bus::after{content:'';position:absolute;top:-6px;width:13px;height:13px;border-radius:2px}
+.bus::before{inset-inline-start:0;background:var(--amber)}
+.bus::after{inset-inline-end:0;border:1px solid var(--muted);background:var(--bg)}
+
+section.block{padding-bottom:4px}
+.head{display:grid;grid-template-columns:1fr minmax(0,380px);gap:32px;align-items:end;margin-bottom:48px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.5vw,64px);line-height:1;margin:0;letter-spacing:-.005em}
+body[dir=rtl] h2{line-height:1.25}
+.head p{color:var(--muted);margin:0;font-size:15px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
+.about p.lead{font-size:19px;line-height:1.65;margin:0;color:var(--ink)}
+.facts{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts li span:first-child{color:var(--muted)}
+.facts li span:last-child{text-align:end;font-weight:500}
+
+/* experience */
+.timeline{display:grid;gap:0;border-inline-start:1px solid var(--line);margin-inline-start:6px}
+.job{position:relative;display:grid;grid-template-columns:170px 1fr;gap:28px;padding:0 0 52px 36px}
+.job::before{content:'';position:absolute;inset-inline-start:-6px;top:6px;width:11px;height:11px;border-radius:2px;background:var(--bg);border:1px solid var(--amber)}
+.job:first-child::before{background:var(--amber)}
+.date{font-family:var(--display);font-weight:600;font-size:17px;color:var(--muted);padding-top:2px}
+.job h3{font-family:var(--body);font-weight:600;font-size:21px;line-height:1.35;margin:0 0 14px}
+.company{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px;color:var(--ink);font-size:15px;font-weight:500}
+.logos{display:flex;gap:8px;flex:none}
+.logo{width:52px;height:52px;border-radius:6px;background:#f4f1ea;display:grid;place-items:center;overflow:hidden;padding:5px}
+.logo img{width:100%;height:100%;object-fit:contain}
+.logo.dark{background:#000}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--muted);font-size:15px}
+.job li{padding-inline-start:20px;position:relative}
+.job li::before{content:'';position:absolute;inset-inline-start:0;top:11px;width:8px;height:1px;background:var(--amber)}
+.job > div > p{margin:0;color:var(--muted);font-size:15px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.skill{padding:26px 0;border-top:1px solid var(--line)}
+.skill h3{font-family:var(--display);font-weight:600;font-size:26px;margin:0 0 12px;line-height:1.1}
+.skill p{margin:0;color:var(--muted);font-size:15px;line-height:1.8}
+
+/* testing */
+.instruments{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.instruments h3{font-family:var(--display);font-weight:600;font-size:24px;margin:0 0 6px}
+.row{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row .label{color:var(--muted);flex:none}
+.row .dots{flex:1;border-bottom:1px dotted #4a4b47;transform:translateY(-4px);min-width:20px}
+.row .value{font-weight:600;text-align:end}
+
+/* education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.degree{padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.degree .year{font-family:var(--display);font-weight:700;font-size:56px;line-height:1;color:var(--amber)}
+.degree h3{font-size:19px;font-weight:600;margin:10px 0 6px}
+.degree p{margin:0;color:var(--muted);font-size:15px}
+.certs{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.certs li{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.certs b{font-family:var(--display);font-weight:700;font-size:18px;color:var(--amber);min-width:44px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding:64px 0 40px;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(48px,7vw,92px);line-height:.95}
+body[dir=rtl] .contact h2{line-height:1.25}
+.contact p{color:var(--muted);margin:22px 0 0;max-width:540px}
+.contact-links{display:grid;gap:0;min-width:300px}
+.contact-links a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.contact-links a:first-child{border-top:1px solid var(--line)}
+.contact-links a:hover{color:var(--amber)}
+.contact-links a span:last-child{color:var(--muted)}
+
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer a:hover{color:var(--amber)}
+
+/* responsive */
+@media(max-width:900px){
+  .navlinks{display:none;position:absolute;top:70px;inset-inline:0;background:var(--bg);flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line)}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .menu{display:inline-block}
+  .hero{grid-template-columns:1fr;gap:44px;padding-top:48px}
+  .portrait{max-width:380px}
+  .head{grid-template-columns:1fr;gap:16px;margin-bottom:36px}
+  .about,.edu,.instruments{grid-template-columns:1fr;gap:40px}
+  .figures{grid-template-columns:repeat(2,1fr)}
+  .figure:nth-child(3){border-top:1px solid var(--line)}
+  .figure:nth-child(3),.figure:nth-child(4){padding-top:22px}
+  .figure:nth-child(even){border-inline-start:1px solid var(--line);padding-inline-start:24px}
+  .figure:nth-child(3),.figure:nth-child(4){border-top:1px solid var(--line)}
+  .figure:nth-child(odd){padding-inline-end:24px}
+  .contact{grid-template-columns:1fr}
+  .contact-links{min-width:0}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .nav{height:62px}
+  .navlinks{top:62px}
+  .btn-ghost{padding:7px 11px;font-size:12px}
+  .hero{padding-top:36px;gap:36px}
+  .bus{margin:72px 0 56px}
+  .job{grid-template-columns:1fr;gap:10px;padding-inline-start:26px}
+  .job::before{inset-inline-start:-6px}
+  .skills{grid-template-columns:1fr}
+  .figure strong{font-size:38px}
+  .actions .btn{flex:1 1 auto;justify-content:center}
+  .contact h2{font-size:48px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="lamp" aria-hidden="true"></span><span>Amr Alaa El Deen</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about" data-en="About" data-ar="نبذة">About</a>
+      <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#testing" data-en="Testing" data-ar="الاختبارات">Testing</a>
+      <a href="#education" data-en="Education" data-ar="التعليم">Education</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    </nav>
+    <div class="navright">
+      <button class="btn-ghost" id="langBtn">عربي</button>
+      <button class="btn-ghost menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+<div class="wrap">
+
+  <section class="hero">
+    <div>
+      <div class="status"><i></i><span data-en="Open to engineering opportunities" data-ar="متاح للفرص الهندسية">Open to engineering opportunities</span></div>
+      <h1 data-en="Amr Alaa<br>El Deen Kamel" data-ar="عمرو علاء<br>الدين كامل">Amr Alaa<br>El Deen Kamel</h1>
+      <p class="role" data-en="Electrical Inspector · Electrical QA/QC Engineer · Testing &amp; Commissioning" data-ar="مفتش كهرباء · مهندس جودة كهربائية · الاختبارات والتكليف">Electrical Inspector · Electrical QA/QC Engineer · Testing &amp; Commissioning</p>
+      <p class="intro" data-en="Certified Quality Engineer with 10+ years of experience in electrical inspection, QA/QC, testing &amp; commissioning, and site supervision across building projects, substations, and power plants. Focused on safe, reliable electrical systems — from inspection to energization." data-ar="مهندس جودة معتمد ومفتش كهرباء بخبرة تتجاوز 10 سنوات في الفحص الكهربائي وضمان الجودة والاختبارات والتكليف والإشراف الميداني بمشروعات المباني والمحطات الفرعية ومحطات توليد الطاقة. أركز على سلامة واعتمادية الأنظمة الكهربائية من الفحص حتى التشغيل.">Certified Quality Engineer with 10+ years of experience in electrical inspection, QA/QC, testing &amp; commissioning, and site supervision across building projects, substations, and power plants. Focused on safe, reliable electrical systems — from inspection to energization.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/cv-en.pdf" download data-en="Download English CV ↓" data-ar="تحميل السيرة بالإنجليزية ↓">Download English CV ↓</a>
+        <a class="btn" href="assets/cv-ar.pdf" download data-en="Arabic CV ↓" data-ar="السيرة بالعربية ↓">Arabic CV ↓</a>
+      </div>
+      <div class="meta">
+        <span>Alexandria, Egypt</span>
+        <span>amralaaeldeen16@gmail.com</span>
+      </div>
+    </div>
+
+    <figure class="portrait">
+      <img src="assets/portrait.jpg" alt="Amr Alaa El Deen Kamel">
+      <figcaption>
+        <span data-en="Amr Kamel" data-ar="عمرو كامل">Amr Kamel</span>
+        <span data-en="Electrical QA/QC" data-ar="الجودة الكهربائية">Electrical QA/QC</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="figures">
+    <div class="figure"><strong>10+</strong><span data-en="Years in the field" data-ar="سنوات في الميدان">Years in the field</span></div>
+    <div class="figure"><strong>66kV</strong><span data-en="Highest voltage inspected" data-ar="أعلى جهد تم فحصه">Highest voltage inspected</span></div>
+    <div class="figure"><strong>100MW</strong><span data-en="Power plant experience" data-ar="خبرة في محطات التوليد">Power plant experience</span></div>
+    <div class="figure"><strong>CQE</strong><span data-en="Certified Quality Engineer" data-ar="مهندس جودة معتمد">Certified Quality Engineer</span></div>
+  </div>
+
+  <div class="bus" aria-hidden="true"></div>
+
+  <section class="block" id="about">
+    <div class="head">
+      <h2 data-en="Built on quality." data-ar="مبني على الجودة.">Built on quality.</h2>
+      <p data-en="A practical, field-focused background across power, buildings, distribution and industrial systems." data-ar="خبرة عملية وميدانية في محطات الطاقة والمباني وشبكات التوزيع والأنظمة الصناعية.">A practical, field-focused background across power, buildings, distribution and industrial systems.</p>
+    </div>
+    <div class="about">
+      <p class="lead" data-en="Electrical Inspector and Certified Quality Engineer (CQE), experienced in verifying installations against approved shop drawings, technical specifications and HSE requirements. Skilled in pre-energization inspections, electrical testing, protection verification, cable diagnostics and technical reporting." data-ar="مفتش كهرباء ومهندس جودة معتمد (CQE)، لدي خبرة في مراجعة وتنفيذ الأعمال طبقاً للمخططات التنفيذية والمواصفات الفنية ومتطلبات السلامة. متخصص في فحوصات ما قبل التشغيل والاختبارات الكهربائية والتحقق من أنظمة الحماية وتشخيص أعطال الكابلات وإعداد التقارير الفنية.">Electrical Inspector and Certified Quality Engineer (CQE), experienced in verifying installations against approved shop drawings, technical specifications and HSE requirements. Skilled in pre-energization inspections, electrical testing, protection verification, cable diagnostics and technical reporting.</p>
+      <ul class="facts">
+        <li><span data-en="Location" data-ar="الموقع">Location</span><span data-en="Alexandria, Egypt" data-ar="الإسكندرية، مصر">Alexandria, Egypt</span></li>
+        <li><span data-en="English" data-ar="الإنجليزية">English</span><span>B2 · Upper-Intermediate</span></li>
+        <li><span data-en="Military status" data-ar="الموقف من التجنيد">Military status</span><span data-en="Completed" data-ar="أدى الخدمة">Completed</span></li>
+        <li><span data-en="Specialty" data-ar="التخصص">Specialty</span><span data-en="Electrical QA/QC & T&amp;C" data-ar="الجودة والاختبارات الكهربائية">Electrical QA/QC &amp; T&amp;C</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="bus" aria-hidden="true"></div>
+
+  <section class="block" id="experience">
+    <div class="head">
+      <h2 data-en="Where I’ve worked." data-ar="أين عملت.">Where I’ve worked.</h2>
+      <p data-en="More than a decade across power generation, building projects and industrial maintenance." data-ar="أكثر من عشر سنوات في توليد الطاقة ومشروعات المباني والصيانة الصناعية.">More than a decade across power generation, building projects and industrial maintenance.</p>
+    </div>
+
+    <div class="timeline">
+      <article class="job">
+        <div class="date">2020 — <span data-en="Present" data-ar="الآن">Present</span></div>
+        <div>
+          <h3 data-en="O&amp;M Supervisor — Electrical QA/QC &amp; O&amp;M" data-ar="مشرف تشغيل وصيانة — الجودة الكهربائية والتشغيل والصيانة">O&amp;M Supervisor — Electrical QA/QC &amp; O&amp;M</h3>
+          <div class="company">
+            <span class="logos"><span class="logo"><img src="assets/logos/kahraba.png" alt=""></span></span>
+            <span data-en="National Company for Electricity (EKHO Group) · Egypt" data-ar="الشركة الوطنية للكهرباء (مجموعة EKHO) · مصر">National Company for Electricity (EKHO Group) · Egypt</span>
+          </div>
+          <ul>
+            <li data-en="Conduct pre-energization inspections, insulation resistance (IR), Hipot and ground-grid resistance tests for switchgears, transformers and RMUs across 400V–66kV networks." data-ar="تنفيذ فحوصات ما قبل التشغيل واختبارات مقاومة العزل IR والجهد العالي Hipot ومقاومة شبكات التأريض للموزعات والمحولات ووحدات RMU لشبكات 400V–66kV.">Conduct pre-energization inspections, insulation resistance (IR), Hipot and ground-grid resistance tests for switchgears, transformers and RMUs across 400V–66kV networks.</li>
+            <li data-en="Inspect and test VAMP and SEPAM protection relays, DC systems (110V/24V), UPS and SCADA panels (Wärtsilä WOIS, Bergen WinCC, Vijeo Citect)." data-ar="فحص واختبار مرحلات الحماية VAMP وSEPAM وأنظمة التيار المستمر 110V/24V وأجهزة UPS ولوحات SCADA (Wärtsilä WOIS وBergen WinCC وVijeo Citect).">Inspect and test VAMP and SEPAM protection relays, DC systems (110V/24V), UPS and SCADA panels (Wärtsilä WOIS, Bergen WinCC, Vijeo Citect).</li>
+            <li data-en="Supervise MV/LV cable laying, terminations and jointing; locate underground cable faults using Megger STX 40." data-ar="فحص تمديد كابلات الجهد المتوسط والمنخفض والإشراف على النهايات والوصلات وتحديد أعطال الكابلات الأرضية باستخدام Megger STX 40.">Supervise MV/LV cable laying, terminations and jointing; locate underground cable faults using Megger STX 40.</li>
+            <li data-en="Apply QA/QC and HSE requirements at Borg El Arab Plants 1 &amp; 2 (100 MW) and external distribution switchgears; perform RCA and prepare technical reports." data-ar="تطبيق متطلبات الجودة والسلامة بمحطتي برج العرب 1 و2 بقدرة 100 ميجاوات والموزعات الخارجية، وتحليل الأسباب الجذرية للأعطال وإعداد التقارير الفنية.">Apply QA/QC and HSE requirements at Borg El Arab Plants 1 &amp; 2 (100 MW) and external distribution switchgears; perform RCA and prepare technical reports.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="date">2016 — 2020</div>
+        <div>
+          <h3 data-en="Electrical Site &amp; Technical Office Engineer" data-ar="مهندس موقع ومكتب فني كهرباء">Electrical Site &amp; Technical Office Engineer</h3>
+          <div class="company">
+            <span class="logos"><span class="logo"><img src="assets/logos/antoniadis.jpg" alt=""></span></span>
+            <span data-en="Antoniadis City Complex · Alexandria, Egypt" data-ar="مجمع أنطونيادس سيتي · الإسكندرية، مصر">Antoniadis City Complex · Alexandria, Egypt</span>
+          </div>
+          <ul>
+            <li data-en="Inspected and handed over electrical installations in residential and commercial buildings against approved shop drawings and safety codes." data-ar="فحص واستلام التركيبات الكهربائية بالمباني السكنية والتجارية طبقاً للمخططات التنفيذية المعتمدة وأكواد السلامة.">Inspected and handed over electrical installations in residential and commercial buildings against approved shop drawings and safety codes.</li>
+            <li data-en="Supervised and inspected 11kV substations, MDBs, earthing grids and external lighting." data-ar="الإشراف على وفحص محطات التوزيع الفرعية 11kV ولوحات MDB وشبكات التأريض والإنارة الخارجية.">Supervised and inspected 11kV substations, MDBs, earthing grids and external lighting.</li>
+            <li data-en="Inspected MV/LV cable laying and jointing alongside CCTV, Fire Alarm, MATV and telecom networks." data-ar="فحص تمديد ووصل كابلات الجهد المتوسط والمنخفض وأنظمة CCTV وإنذار الحريق وMATV وشبكات الاتصالات.">Inspected MV/LV cable laying and jointing alongside CCTV, Fire Alarm, MATV and telecom networks.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="date">2014 — 2016</div>
+        <div>
+          <h3 data-en="Electrical Maintenance &amp; Control Engineer" data-ar="مهندس صيانة وتحكم كهربائي">Electrical Maintenance &amp; Control Engineer</h3>
+          <div class="company">
+            <span class="logos"><span class="logo"><img src="assets/logos/elmanara.jpg" alt=""></span></span>
+            <span data-en="El Manara for Food Industries · Egypt" data-ar="شركة المنارة للصناعات الغذائية · مصر">El Manara for Food Industries · Egypt</span>
+          </div>
+          <p data-en="Inspected and maintained LV distribution panels, classic control circuits, PLCs, VFDs, sensors and industrial motors serving chillers, boilers and compressors." data-ar="فحص وصيانة لوحات التوزيع منخفضة الجهد ودوائر التحكم التقليدية وأنظمة PLC ومغيرات السرعة VFDs والحساسات والمحركات الصناعية ومرافق المبردات والغلايات والضواغط.">Inspected and maintained LV distribution panels, classic control circuits, PLCs, VFDs, sensors and industrial motors serving chillers, boilers and compressors.</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="date">2010 — 2014</div>
+        <div>
+          <h3 data-en="Technical Training — Maintenance, Control &amp; Quality" data-ar="تدريب فني — الصيانة والتحكم والجودة">Technical Training — Maintenance, Control &amp; Quality</h3>
+          <div class="company">
+            <span class="logos"><span class="logo"><img src="assets/logos/nlg.jpg" alt=""></span><span class="logo"><img src="assets/logos/encom.jpg" alt=""></span></span>
+            <span data-en="Nile Furnishings Co. &amp; Encom Egypt Cables · Alexandria" data-ar="شركة النيل للمفروشات وشركة إنكم إيجيبت للكابلات · الإسكندرية">Nile Furnishings Co. &amp; Encom Egypt Cables · Alexandria</span>
+          </div>
+          <p data-en="Hands-on training in industrial power systems, electrical fault troubleshooting, motor maintenance, cable factory testing, routine/type tests and final product quality inspection." data-ar="تدريب عملي على أنظمة القوى الصناعية وتشخيص الأعطال الكهربائية وصيانة المحركات واختبارات الكابلات بالمصانع والاختبارات الروتينية والنوعية وفحص جودة المنتج النهائي.">Hands-on training in industrial power systems, electrical fault troubleshooting, motor maintenance, cable factory testing, routine/type tests and final product quality inspection.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="bus" aria-hidden="true"></div>
+
+  <section class="block" id="skills">
+    <div class="head">
+      <h2 data-en="Engineering toolkit." data-ar="أدواتي الهندسية.">Engineering toolkit.</h2>
+      <p data-en="Core competencies used in inspection, maintenance, commissioning and control." data-ar="المهارات الأساسية المستخدمة في الفحص والصيانة والتكليف والتحكم.">Core competencies used in inspection, maintenance, commissioning and control.</p>
+    </div>
+    <div class="skills">
+      <div class="skill"><h3 data-en="Inspection & quality" data-ar="الفحص وضمان الجودة">Inspection &amp; quality</h3><p data-en="Site inspection, shop drawing verification, pre-energization checks, root cause analysis, HSE, technical reports." data-ar="الفحص الميداني ومراجعة المخططات التنفيذية وفحوصات ما قبل التشغيل وتحليل الأسباب الجذرية والسلامة والتقارير الفنية.">Site inspection, shop drawing verification, pre-energization checks, root cause analysis, HSE, technical reports.</p></div>
+      <div class="skill"><h3 data-en="MV / LV systems" data-ar="أنظمة الجهد المتوسط والمنخفض">MV / LV systems</h3><p data-en="400V–66kV networks, switchgears, RMUs, MDBs, transformers, substations, earthing grids." data-ar="شبكات 400V–66kV والموزعات ووحدات RMU ولوحات MDB والمحولات والمحطات الفرعية وشبكات التأريض.">400V–66kV networks, switchgears, RMUs, MDBs, transformers, substations, earthing grids.</p></div>
+      <div class="skill"><h3 data-en="Protection & control" data-ar="الحماية والتحكم">Protection &amp; control</h3><p data-en="VAMP and SEPAM relays, DC 110/24V systems, UPS, PLCs, VFDs, classic control circuits." data-ar="مرحلات VAMP وSEPAM وأنظمة التيار المستمر 110/24V وأجهزة UPS وPLC وVFD ودوائر التحكم التقليدية.">VAMP and SEPAM relays, DC 110/24V systems, UPS, PLCs, VFDs, classic control circuits.</p></div>
+      <div class="skill"><h3 data-en="SCADA & automation" data-ar="SCADA والأتمتة">SCADA &amp; automation</h3><p>Wärtsilä WOIS, Bergen WinCC, Vijeo Citect, Node-RED, Arduino, Python, SQL, AutoCAD Electrical.</p></div>
+      <div class="skill"><h3 data-en="Building services" data-ar="أنظمة المباني">Building services</h3><p data-en="MV/LV cable laying and jointing, fire alarm, CCTV, MATV, telecom networks." data-ar="تمديد ووصل كابلات الجهد المتوسط والمنخفض والإنذار المبكر للحريق وCCTV وMATV والاتصالات.">MV/LV cable laying and jointing, fire alarm, CCTV, MATV, telecom networks.</p></div>
+      <div class="skill"><h3 data-en="Testing & diagnostics" data-ar="الاختبارات والتشخيص">Testing &amp; diagnostics</h3><p data-en="IR and Hipot tests, ground resistance, breaker timing, transformer ratio, cable fault location." data-ar="اختبارات IR وHipot ومقاومة التأريض وتوقيت القواطع ونسبة المحولات وتحديد أعطال الكابلات.">IR and Hipot tests, ground resistance, breaker timing, transformer ratio, cable fault location.</p></div>
+    </div>
+  </section>
+
+  <div class="bus" aria-hidden="true"></div>
+
+  <section class="block" id="testing">
+    <div class="head">
+      <h2 data-en="Instruments in the field." data-ar="أجهزة الاختبار الميدانية.">Instruments in the field.</h2>
+      <p data-en="Testing and diagnostic instruments and control platforms listed in my professional CV." data-ar="أجهزة الفحص والتشخيص ومنصات التحكم الواردة في سيرتي الذاتية.">Testing and diagnostic instruments and control platforms listed in my professional CV.</p>
+    </div>
+    <div class="instruments">
+      <div>
+        <h3 data-en="Electrical testing" data-ar="أجهزة الاختبارات الكهربائية">Electrical testing</h3>
+        <div class="row"><span class="label" data-en="Insulation / Hipot" data-ar="العزل / Hipot">Insulation / Hipot</span><span class="dots"></span><span class="value">IR &amp; Hipot Testers</span></div>
+        <div class="row"><span class="label" data-en="Cable fault location" data-ar="تحديد أعطال الكابلات">Cable fault location</span><span class="dots"></span><span class="value">Megger STX 40</span></div>
+        <div class="row"><span class="label" data-en="Breaker testing" data-ar="اختبار القواطع">Breaker testing</span><span class="dots"></span><span class="value">CBT-4</span></div>
+        <div class="row"><span class="label" data-en="Winding test" data-ar="اختبار الملفات">Winding test</span><span class="dots"></span><span class="value">JYR-10C</span></div>
+        <div class="row"><span class="label" data-en="Transformer ratio" data-ar="نسبة المحولات">Transformer ratio</span><span class="dots"></span><span class="value">XTRM-5</span></div>
+        <div class="row"><span class="label" data-en="General electrical testing" data-ar="اختبارات كهربائية عامة">General electrical testing</span><span class="dots"></span><span class="value">KPS-MA500</span></div>
+      </div>
+      <div>
+        <h3 data-en="Protection & platforms" data-ar="الحماية والمنصات">Protection &amp; platforms</h3>
+        <div class="row"><span class="label" data-en="Protection relays" data-ar="مرحلات الحماية">Protection relays</span><span class="dots"></span><span class="value">VAMP 210 / 260 / 265 / 140</span></div>
+        <div class="row"><span class="label" data-en="Protection relays" data-ar="مرحلات الحماية">Protection relays</span><span class="dots"></span><span class="value">SEPAM 20 / 40 / 80</span></div>
+        <div class="row"><span class="label" data-en="Power plant SCADA" data-ar="SCADA محطات التوليد">Power plant SCADA</span><span class="dots"></span><span class="value">Wärtsilä WOIS</span></div>
+        <div class="row"><span class="label" data-en="Engine monitoring" data-ar="مراقبة المحركات">Engine monitoring</span><span class="dots"></span><span class="value">Bergen WinCC</span></div>
+        <div class="row"><span class="label" data-en="SCADA platform" data-ar="منصة SCADA">SCADA platform</span><span class="dots"></span><span class="value">Vijeo Citect</span></div>
+        <div class="row"><span class="label" data-en="Design & automation" data-ar="التصميم والأتمتة">Design &amp; automation</span><span class="dots"></span><span class="value">AutoCAD · PLC</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bus" aria-hidden="true"></div>
+
+  <section class="block" id="education">
+    <div class="head">
+      <h2 data-en="Education &amp; credentials." data-ar="المؤهلات والشهادات.">Education &amp; credentials.</h2>
+    </div>
+    <div class="edu">
+      <div>
+        <div class="degree">
+          <div class="year">2014</div>
+          <h3 data-en="B.Sc. in Industrial Education" data-ar="بكالوريوس التعليم الصناعي">B.Sc. in Industrial Education</h3>
+          <p data-en="Beni-Suef University · Process Control Technology · Very Good (Graduation Project: Excellent)" data-ar="جامعة بني سويف · تكنولوجيا التحكم في العمليات · التقدير: جيد جداً (مشروع التخرج: ممتاز)">Beni-Suef University · Process Control Technology · Very Good (Graduation Project: Excellent)</p>
+        </div>
+        <div class="degree" style="margin-bottom:0;border-bottom:0">
+          <div class="year">2010</div>
+          <h3 data-en="5-Year Industrial Technical Diploma" data-ar="دبلوم فني صناعي (نظام 5 سنوات)">5-Year Industrial Technical Diploma</h3>
+          <p data-en="Electrical Machines &amp; Equipment · Grade: Excellent" data-ar="تخصص الآلات والمعدات الكهربائية · التقدير: ممتاز">Electrical Machines &amp; Equipment · Grade: Excellent</p>
+        </div>
+      </div>
+      <ul class="certs">
+        <li><b>CQE</b><span data-en="Certified Quality Engineer — Registered Member" data-ar="مهندس جودة معتمد CQE — عضو مسجل">Certified Quality Engineer — Registered Member</span></li>
+        <li><b>HSE</b><span data-en="Occupational Health &amp; Safety Specialist" data-ar="أخصائي السلامة والصحة المهنية">Occupational Health &amp; Safety Specialist</span></li>
+        <li><b>MV</b><span data-en="MV Cable Jointing &amp; Terminations — Elsewedy Electric" data-ar="وصلات ونهايات كابلات الجهد المتوسط — السويدي إلكتريك">MV Cable Jointing &amp; Terminations — Elsewedy Electric</span></li>
+        <li><b>STX</b><span data-en="Underground Cable Fault Location — Megger STX 40" data-ar="تحديد أعطال الكابلات الأرضية — Megger STX 40">Underground Cable Fault Location — Megger STX 40</span></li>
+        <li><b>SE</b><span data-en="Electrical Fault Finding &amp; Control — Schneider Electric" data-ar="اكتشاف الأعطال الكهربائية والتحكم — Schneider Electric">Electrical Fault Finding &amp; Control — Schneider Electric</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2 data-en="Let’s connect." data-ar="يسعدني التواصل.">Let’s connect.</h2>
+      <p data-en="Available for Electrical Inspection, QA/QC, Testing &amp; Commissioning and O&amp;M opportunities." data-ar="متاح لفرص العمل في التفتيش الكهربائي وضمان الجودة والاختبارات والتكليف والتشغيل والصيانة.">Available for Electrical Inspection, QA/QC, Testing &amp; Commissioning and O&amp;M opportunities.</p>
+    </div>
+    <div class="contact-links">
+      <a href="mailto:amralaaeldeen16@gmail.com"><span>amralaaeldeen16@gmail.com</span><span>✉</span></a>
+      <a href="tel:+201124051009"><span>+20 112 405 1009</span><span data-en="Call" data-ar="اتصال">Call</span></a>
+      <a href="tel:+201277557143"><span>+20 127 755 7143</span><span data-en="Call" data-ar="اتصال">Call</span></a>
+      <a href="assets/cv-en.pdf" download><span data-en="Download CV (PDF)" data-ar="تحميل السيرة (PDF)">Download CV (PDF)</span><span>↓</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="year"></span> Amr Alaa El Deen Kamel</span>
+    <span data-en="Electrical inspection · QA/QC · Testing &amp; commissioning" data-ar="الفحص الكهربائي · الجودة · الاختبارات والتكليف">Electrical inspection · QA/QC · Testing &amp; commissioning</span>
+    <a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a>
+  </footer>
+
+</div>
+</main>
+
+<script>
+const langBtn=document.getElementById('langBtn'),menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+let lang='en';
+function setLang(next){
+  lang=next;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.body.dir=lang==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-en]').forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});
+  langBtn.textContent=lang==='en'?'عربي':'English';
+  document.title=lang==='en'?'Amr Alaa El Deen Kamel — Electrical Inspector':'عمرو علاء الدين كامل — مفتش كهرباء';
+}
+langBtn.addEventListener('click',()=>setLang(lang==='en'?'ar':'en'));
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
